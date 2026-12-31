@@ -89,9 +89,9 @@ Please don’t redistribute or resell my resources, or claim them as your own.
 ## <img src="./assets/crown.gif" width="29" alt="" align="absmiddle"> GitHub contributions
 
 <p align="center">
-  <a href="https://github.com/ZuffyMC?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/activity.png"><img src="./assets/activity.gif" width="100%" alt="2026 contribution calendar for ZuffyMC. 56 active days as of December 31, 2026."></picture></a>
+  <a href="https://github.com/ZuffyMC?tab=overview"><img src="https://raw.githubusercontent.com/ZuffyMC/ZuffyMC/profile-data/activity.svg" width="100%" alt="ZuffyMC’s GitHub contributions and active days over the last 365 days"></a>
   <br>
-  <strong>2026</strong> &nbsp;·&nbsp; 56 active days &nbsp;·&nbsp; Dec 31 snapshot
+  <a href="https://github.com/ZuffyMC/ZuffyMC/actions/workflows/activity.yml">Calendar updates</a> &nbsp;·&nbsp; <a href="https://github.com/ZuffyMC?tab=overview">GitHub activity</a>
 </p>
 
 <div align="center">
