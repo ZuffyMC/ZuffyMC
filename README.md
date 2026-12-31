@@ -1,84 +1,57 @@
-<div align="center">
-
-# Hey, I'm ZuffyMC 👋
-
-### Minecraft Developer • Website Builder
-
-I build useful tools, plugins, bots, websites, and digital resources for the community.  
-Some of my projects are shared for free through Modrinth, while the source code may remain private.
-
-[![Website](https://img.shields.io/badge/Website-NexusCloud.id-00AEEF?style=for-the-badge)](https://nexuscloud.id)
-[![Modrinth](https://img.shields.io/badge/Modrinth-ZuffyMC-1BD96A?style=for-the-badge)](https://modrinth.com/user/ZuffyMC)
-[![Location](https://img.shields.io/badge/Location-Indonesia-red?style=for-the-badge)](#)
-
-</div>
-
----
-
-## About Me
-
-I'm a developer from Indonesia with experience in Minecraft server development, plugin creation, Discord bot development, website development, and server optimization.
-
-I focus on creating clean, useful, and reliable digital resources for communities, server owners, and online projects. My goal is to build tools that are simple to use, easy to understand, and helpful in real-world usage.
-
-I work on different types of projects, including Minecraft resources, Discord automation tools, websites, dashboards, server utilities, and community-focused systems.
-
-Some of my resources may be released for free on Modrinth to support the community, while the source code may remain private for security, maintenance, and project protection reasons.
-
----
-
-## Project Policy
-
-Most of my public resources are planned to be released through Modrinth as free resources for the community.
-
-Please note:
-
-- Some projects may be free to use but not open source
-- Source code may remain private for security, maintenance, and project protection reasons
-- Public pages may contain documentation, releases, changelogs, and usage guides
-- Redistribution, resale, or claiming my work as your own is not allowed
-- Always download my resources from my official Modrinth page only
-
----
-
-## Tech & Tools
+<p align="center">
+  <img src="./assets/zuffymc.png" width="100%" alt="ZuffyMC — Minecraft and web developer. A moonlit cabin by a lake, drawn in pixel art.">
+</p>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,gradle,maven,js,ts,nodejs,html,css,react,nextjs,github,git,linux,mysql,cloudflare,idea,vscode,docker,postgres,sqlite,redis,nginx,ubuntu,bash,md,discordjs,npm,pnpm,postman,githubactions" />
+### Hey, I’m ZuffyMC 👋
+
+I’m a Minecraft developer from **Indonesia**.<br>
+I make plugins, websites, dashboards, and Discord bots for server communities.
+
+**[Modrinth ↗](https://modrinth.com/user/ZuffyMC)** &nbsp;·&nbsp; **[NexusCloud ↗](https://nexuscloud.id/)** &nbsp;·&nbsp; **[Repos ↗](https://github.com/ZuffyMC?tab=repositories)**
 
 </div>
 
-<br>
+## Minecraft plugins
 
-<div align="center">
+<p align="center">
+  <a href="https://modrinth.com/plugin/simplegps"><img src="./assets/simplegps.png" width="32%" alt="SimpleGPS — waypoint navigation on Modrinth"></a>
+  <a href="https://modrinth.com/plugin/quickdeal"><img src="./assets/quickdeal.png" width="32%" alt="QuickDeal — player marketplace on Modrinth"></a>
+  <a href="https://modrinth.com/plugin/trustify"><img src="./assets/trustify.png" width="32%" alt="Trustify — player reputation on Modrinth"></a>
+</p>
 
-![Java](https://img.shields.io/badge/Java-Plugin%20Development-red?style=for-the-badge)
-![Gradle](https://img.shields.io/badge/Gradle-Build%20Automation-02303A?style=for-the-badge)
-![Maven](https://img.shields.io/badge/Maven-Project%20Management-C71A36?style=for-the-badge)
-![Paper API](https://img.shields.io/badge/Paper%20API-Minecraft%20Plugins-222222?style=for-the-badge)
-![Bukkit API](https://img.shields.io/badge/Bukkit%20API-Server%20Development-orange?style=for-the-badge)
-![Adventure](https://img.shields.io/badge/Adventure-Text%20Components-purple?style=for-the-badge)
-![MiniMessage](https://img.shields.io/badge/MiniMessage-Modern%20Formatting-1BD96A?style=for-the-badge)
-![YAML](https://img.shields.io/badge/YAML-Plugin%20Configuration-blue?style=for-the-badge)
-![Node.js](https://img.shields.io/badge/Node.js-Discord%20Bots-green?style=for-the-badge)
-![Discord.js](https://img.shields.io/badge/Discord.js-Bot%20Development-5865F2?style=for-the-badge)
-![Web](https://img.shields.io/badge/Web-Development-blue?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-Server%20Management-black?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-Container%20Deployment-2496ED?style=for-the-badge)
-![Nginx](https://img.shields.io/badge/Nginx-Reverse%20Proxy-009639?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-Database%20Systems-4479A1?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database%20Systems-4169E1?style=for-the-badge)
-![SQLite](https://img.shields.io/badge/SQLite-Lightweight%20Storage-003B57?style=for-the-badge)
-![Redis](https://img.shields.io/badge/Redis-Cache%20System-DC382D?style=for-the-badge)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-DNS%20%26%20Security-F38020?style=for-the-badge)
+**[SimpleGPS](https://github.com/ZuffyMC/SimpleGPS)** · Pick a waypoint and follow a trail of particles to your destination.<br>
+**[QuickDeal](https://github.com/ZuffyMC/QuickDeal)** · Drag an item into the auction house, set a price, and track your sales.<br>
+**[Trustify](https://github.com/ZuffyMC/Trustify)** · Rate other players and see how their reputation changes over time.
 
-</div>
+## Behind the scenes
 
----
+I use **Java** for Minecraft plugins, **Next.js** for dashboards, and **Node.js** for Discord bots.
 
-<div align="center">
+<details>
+<summary><strong>Explore my toolbox</strong></summary>
 
-### Building useful digital resources, one project at a time.
+| Area | Tools |
+| --- | --- |
+| Minecraft | Java, Paper API, Bukkit API, Adventure, MiniMessage, YAML |
+| Web & bots | TypeScript, JavaScript, React, Next.js, HTML, CSS, Node.js, discord.js |
+| Storage | MySQL, PostgreSQL, SQLite, Redis |
+| Infrastructure | Linux, Ubuntu, Bash, Docker, Nginx, Cloudflare |
+| Build & delivery | Gradle, Maven, npm, pnpm, Git, GitHub Actions |
+| Workspace | IntelliJ IDEA, VS Code, Postman, Markdown |
 
-</div>
+</details>
+
+<details>
+<summary><strong>Downloads and usage</strong></summary>
+
+Please download my plugins only from [my official Modrinth page](https://modrinth.com/user/ZuffyMC). Some releases are free to use while their source code stays private. Public repositories may contain guides, release notes, and changelogs.
+
+Please don’t redistribute or resell my resources, or claim them as your own.
+
+</details>
+
+<p align="center">
+  <img src="./assets/campfire.png" width="100%" alt="">
+</p>
