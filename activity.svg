@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="238" viewBox="0 0 900 238" role="img" aria-labelledby="title">
-<title id="title">ZuffyMC · 268 contributions on 56 active days in the 365 days through 2027-01-01</title>
+<title id="title">ZuffyMC · 285 contributions on 57 active days in the 365 days through 2027-01-01</title>
 <defs>
   <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#0d1936"/><stop offset="1" stop-color="#251b4a"/></linearGradient>
   <path id="star" d="M-6 0H6M0-6V6" stroke="#a0ffed" stroke-width="2"/>
@@ -13,8 +13,8 @@
 </style>
 <rect width="900" height="238" rx="10" fill="url(#sky)"/>
 <g class="spark"><use href="#star" x="29" y="32"/><use href="#star" x="870" y="185"/><use href="#star" x="555" y="29"/></g>
-<text class="stat" x="55" y="40">268 contributions</text>
-<text class="stat" x="335" y="40">56 active days</text>
+<text class="stat" x="55" y="40">285 contributions</text>
+<text class="stat" x="335" y="40">57 active days</text>
 <text x="845" y="39" text-anchor="end">Last 365 days</text>
 <text x="24" y="113">M</text><text x="24" y="143">W</text><text x="24" y="173">F</text>
 <rect x="55" y="161" width="12" height="12" rx="2" fill="#253259"><title>2026-01-02 · 0</title></rect>
@@ -392,7 +392,7 @@
 <rect x="835" y="116" width="12" height="12" rx="2" fill="#253259"><title>2026-12-29 · 0</title></rect>
 <rect x="835" y="131" width="12" height="12" rx="2" fill="#253259"><title>2026-12-30 · 0</title></rect>
 <rect x="835" y="146" width="12" height="12" rx="2" fill="#235e85"><title>2026-12-31 · 6</title></rect>
-<rect x="835" y="161" width="12" height="12" rx="2" fill="#253259"><title>2027-01-01 · 0</title></rect>
+<rect x="835" y="161" width="12" height="12" rx="2" fill="#37c9b5"><title>2027-01-01 · 17</title></rect>
 <text x="55" y="219">Through 2027-01-01</text>
 <text x="669" y="219">Less</text>
 <rect x="718" y="207" width="12" height="12" rx="2" fill="#253259"/><rect x="734" y="207" width="12" height="12" rx="2" fill="#235e85"/><rect x="750" y="207" width="12" height="12" rx="2" fill="#168e9b"/><rect x="766" y="207" width="12" height="12" rx="2" fill="#37c9b5"/><rect x="782" y="207" width="12" height="12" rx="2" fill="#94ffcf"/>
